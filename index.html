@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>EuropaCare First</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <img src="../assets/logo_justice.svg" alt="logo"/>
+      <div>
+        <div class="name" id="brandName">EuropaCare First</div>
+        <div class="tag" id="brandTag">Justice, access, dignity.</div>
+      </div>
+    </div>
+    <nav>
+      <button id="btnHome" class="active" type="button">Home</button>
+      <button id="btnHelp" type="button">Get Care</button>
+      <button id="btnReport" type="button">Report</button>
+      <button id="btnAI" type="button">AI Doctor</button>
+      <button id="btnGame" type="button">Mini‑Game</button>
+      <button id="btnSuccess" type="button">My Progress</button>
+      <button id="btnAbout" type="button">About</button>
+    </nav>
+    <div class="lang">
+      <span class="small" id="langLabel">Language</span>
+      <select id="languageSelect" aria-label="language">
+        <option value="EN">🇬🇧 EN</option>
+        <option value="LT">🇱🇹 LT</option>
+        <option value="LV">🇱🇻 LV</option>
+        <option value="RU">🇷🇺 RU</option>
+        <option value="DE">🇩🇪 DE</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Home -->
+  <section class="tab" id="tab_Home">
+    <div class="card" style="text-align:center">
+      <img src="../assets/yggdrasil_splash.svg" alt="Yggdrasil" style="max-width:420px;width:100%;border-radius:16px;border:1px solid #2a2a2a"/>
+      <h1 id="homeTitle">EuropaCare First</h1>
+      <div class="small" id="homeTagline">Justice, access, dignity.</div>
+      <p class="small" id="disclaimerShort"></p>
+      <p id="homeDisclaimer" class="small"></p>
+      <button class="btn secondary" id="exitBtn" type="button">Exit message</button>
+    </div>
+  </section>
+
+  <!-- Help -->
+  <section class="tab hidden" id="tab_Help">
+    <div class="card">
+      <h2 id="helpTitle">Get Care</h2>
+      <div class="row">
+        <div>
+          <label>Country</label>
+          <select id="countrySelect">
+            <option value="LT">Lithuania (LT)</option>
+            <option value="LV">Latvia (LV)</option>
+            <option value="DE">Germany (DE)</option>
+            <option value="UK">United Kingdom (UK)</option>
+            <option value="FR">France (FR)</option>
+            <option value="ES">Spain (ES)</option>
+            <option value="PL">Poland (PL)</option>
+            <option value="IT">Italy (IT)</option>
+            <option value="SE">Sweden (SE)</option>
+          </select>
+          <p class="small">For all EU countries + UK, this project includes a country template. We can fill each with official pathways as we expand.</p>
+        </div>
+        <div>
+          <label>Date of birth (for birthday reward)</label>
+          <input id="dob" type="date"/>
+          <p class="small">Stored locally on device (localStorage) in this demo.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h3>Before visit</h3>
+        <ul id="careChecklist"></ul>
+        <h3>What to say</h3>
+        <ul id="careSay"></ul>
+        <h3>Common blockers</h3>
+        <ul id="careBlockers"></ul>
+        <p class="small" id="careNotes"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section class="tab hidden" id="tab_Report">
+    <div class="card">
+      <h2 id="reportTitle">Report medical injustice</h2>
+      <p class="small" id="reportHint"></p>
+
+      <div class="row">
+        <div>
+          <label>Name</label><input id="rName" placeholder="Name"/>
+          <label>Email</label><input id="rEmail" placeholder="Email"/>
+          <label id="topicLabel">Topic</label><input id="rTopic" placeholder="Topic"/>
+          <label id="urgencyLabel">Urgency</label>
+          <select id="rUrgency">
+            <option value="Emergency">Emergency / severe</option>
+            <option value="Soon">Soon (days)</option>
+            <option value="Routine">Routine</option>
+          </select>
+        </div>
+        <div>
+          <label>Facts (truthful)</label>
+          <textarea id="rDetails" placeholder="Dates, who, what happened, what was refused, what harm occurred..."></textarea>
+          <div class="small" id="noteLegal"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn" id="petitionSend" type="button">Open email draft</button>
+        <span class="badge" id="petitionTitle"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Doctor -->
+  <section class="tab hidden" id="tab_AI">
+    <div class="card">
+      <h2 id="aiTitle">AI Doctor</h2>
+      <p class="small" id="aiHint"></p>
+      <label>Question / situation</label>
+      <textarea id="aiQuery" placeholder="Example: I have knee pain for 2 months after a fall..."></textarea>
+
+      <div class="grid3" style="margin-top:12px">
+        <div class="card">
+          <h3 id="uploadTitle">Upload medical data (optional)</h3>
+          <p class="small" id="uploadHint"></p>
+          <label>Blood results / notes (paste text)</label>
+          <textarea id="bloodText" placeholder="Hb 140, WBC 6.2, CRP 3..."></textarea>
+          <label>Images (demo only)</label>
+          <input type="file" id="fileInput" accept="image/*"/>
+          <p class="small">In a real app, this would upload securely or process on-device. Here we only demonstrate UI.</p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <button class="btn" id="aiButton" type="button">Ask the AI Doctor</button>
+          <pre id="aiAnswer" style="white-space:pre-wrap;margin-top:12px;background:#0f0f0f;border:1px solid #2a2a2a;border-radius:12px;padding:10px;min-height:220px"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Game -->
+  <section class="tab hidden" id="tab_Game">
+    <div class="card">
+      <h2 id="gameTitle">Mini‑Game</h2>
+      <p class="small">If you get bored, tap the red triangle button 5 times.</p>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <button class="btn" id="boredBtn" type="button" style="clip-path:polygon(50% 0%, 0% 100%, 100% 100%);width:70px;height:60px;justify-content:center">F</button>
+        <span class="small" id="boredHint">Tap count: 0/5</span>
+        <span class="badge">Snake: pharmacy‑style</span>
+      </div>
+      <p class="small">After 5 taps, it opens the snake mini‑game (snake.html).</p>
+    </div>
+  </section>
+
+  <!-- Success -->
+  <section class="tab hidden" id="tab_Success">
+    <div class="card">
+      <h2 id="successTitle">My progress</h2>
+      <div class="grid3">
+        <div class="card"><div class="small">Successful outcomes</div><div class="kpi" id="kpiSuccess">0</div></div>
+        <div class="card"><div class="small">Badges</div><div id="badges"></div></div>
+        <div class="card"><div class="small">Birthday reward</div><div id="birthdayReward"></div></div>
+      </div>
+
+      <div class="card">
+        <h3 id="successQuestion">Did you succeed getting the care you needed?</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn good" id="yesBtn" type="button">Yes</button>
+          <button class="btn secondary" id="noBtn" type="button">No</button>
+        </div>
+        <div id="feedbackArea" class="hidden" style="margin-top:12px">
+          <p class="small" id="feedbackPrompt"></p>
+          <textarea id="feedbackText" placeholder="What happened? What should be improved?"></textarea>
+          <button class="btn" id="sendFeedback" type="button" style="margin-top:10px">Send feedback</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 id="rewardTitle">Rewards</h3>
+        <p class="small" id="rewardText"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="tab hidden" id="tab_About">
+    <div class="card">
+      <h2 id="aboutTitle">About</h2>
+      <p class="small" id="aboutText"></p>
+      <p class="small" id="motto"></p>
+    </div>
+  </section>
+</main>
+
+<div class="footer-note">
+  <span id="motto">TARVYDAS IDEAS FOR THE HUMANITY</span>
+</div>
+
+<script src="data.js"></script>
+<script src="translations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

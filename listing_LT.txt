@@ -1,0 +1,22 @@
+APP NAME:
+EuropaCare First
+
+SHORT DESCRIPTION (max ~80 chars):
+Teisingumas, prieiga, orumas. • Tik pagalbinė informacija — ne gydytojas ir ne teisininkas.
+
+FULL DESCRIPTION:
+Praktiškas gidas EU + JK sveikatos sistemoms, biurokratinių klaidų vengimui ir neteisybės raportavimui — jūsų kalba.
+
+Key features:
+• Country-specific checklists: what to bring, what to say, common blockers
+• Report generator: create a respectful email draft to authorities (EU + national)
+• AI Doctor (supportive only): helps you prepare questions and next steps
+• Progress tracking: successes, badges, and motivation
+• Mini-game easter egg for stress relief
+
+Safety & transparency:
+• Ši funkcija teikia tik pagalbinę, informacinę informaciją. Ji nepakeičia gydytojo, radiologo, teisininko ar skubios pagalbos. Esant skubiems simptomams, nedelsdami skambinkite 112.
+• Visada sakykite tiesą. Nefalsifikuokite. Bendraukite pagarbiai ir tiksliai.
+
+Motto:
+TARVYDAS IDEAS FOR THE HUMANITY

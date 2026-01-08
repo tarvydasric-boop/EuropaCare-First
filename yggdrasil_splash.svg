@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+<rect width="100%" height="100%" fill="#0b0b0b"/>
+<g fill="none" stroke="#2f7" stroke-width="8" opacity="0.9">
+<path d="M512 900 C 470 780 450 650 512 540 C 574 650 554 780 512 900"/>
+<path d="M512 540 C 420 470 360 420 310 330 C 410 360 470 410 512 470"/>
+<path d="M512 540 C 604 470 664 420 714 330 C 614 360 554 410 512 470"/>
+<path d="M512 470 C 480 380 480 290 512 200 C 544 290 544 380 512 470"/>
+<path d="M512 220 C 440 200 380 170 330 120 C 410 120 470 150 512 180"/>
+<path d="M512 220 C 584 200 644 170 694 120 C 614 120 554 150 512 180"/>
+</g>
+<text x="512" y="980" font-family="Arial" font-size="48" fill="#f5f5f5" text-anchor="middle">TARVYDAS</text>
+<text x="512" y="1015" font-family="Arial" font-size="20" fill="#aaa" text-anchor="middle">IDEAS FOR THE HUMANITY</text>
+</svg>

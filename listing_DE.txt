@@ -1,0 +1,22 @@
+APP NAME:
+EuropaCare First
+
+SHORT DESCRIPTION (max ~80 chars):
+Gerechtigkeit, Zugang, Würde. • Nur unterstützende Hinweise — kein Arzt oder Anwalt.
+
+FULL DESCRIPTION:
+Praktischer Leitfaden für EU + UK Gesundheitssysteme: Bürokratie vermeiden, Rechte wahren — in Ihrer Sprache.
+
+Key features:
+• Country-specific checklists: what to bring, what to say, common blockers
+• Report generator: create a respectful email draft to authorities (EU + national)
+• AI Doctor (supportive only): helps you prepare questions and next steps
+• Progress tracking: successes, badges, and motivation
+• Mini-game easter egg for stress relief
+
+Safety & transparency:
+• Diese Funktion bietet nur unterstützende, informative Hinweise. Sie ersetzt keinen Arzt, Radiologen, Anwalt oder Notdienst. Bei akuten Beschwerden rufen Sie sofort 112 (oder den lokalen Notruf).
+• Bleiben Sie immer wahrheitsgemäß. Nichts fälschen. Respektvoll und präzise kommunizieren.
+
+Motto:
+TARVYDAS IDEAS FOR THE HUMANITY
